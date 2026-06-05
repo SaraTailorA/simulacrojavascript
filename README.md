@@ -52,6 +52,43 @@ The project follows a modular, MVC-inspired architectural pattern tailored for v
 
 ## Installation & Setup
 
-1. **Install dependencies:**
-   ```bash
-   npm install
+## Installation
+
+### 1. Clone the repository
+
+
+```bash
+cd simulacrojavascript
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+### 4. Start JSON Server
+
+```bash
+npm run server
+```
+
+API available at:
+
+```text
+http://localhost:3000
+```
+
+Application available at:
+
+```text
+http://localhost:5173
+```
+
+---
